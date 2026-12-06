@@ -1,14 +1,105 @@
 {
  "Schema": 1,
- "Generated": "2026-10-04T00:07:34Z",
+ "Generated": "2026-12-06T07:18:03Z",
  "Items": [
+  {
+   "Id": "fx-24",
+   "Kind": "dash",
+   "Name": "FX 24",
+   "Author": "FX Unleashed",
+   "Description": "Endurance dash for Le Mans Ultimate at 60 frames a second: revs, gear, delta and lap times always there, four pages for the race around you, the stint (fuel, virtual energy), tyres and the car.",
+   "Version": "1.0.0",
+   "Games": [
+    "LMU"
+   ],
+   "Cars": [],
+   "Tags": [
+    "endurance",
+    "60fps",
+    "pages",
+    "fuel",
+    "tyres"
+   ],
+   "License": "CC-BY-4.0",
+   "Created": "2026-12-06",
+   "Updated": "2026-12-06",
+   "FormatVersion": 3,
+   "MinPlugin": "0.8.0",
+   "BytesStatic": 6321,
+   "BytesPerSecond": 5391,
+   "Sha256": "8de8f1229d88f7d48b43c8849017d60307de326afb3bf69642cd6dba259dce8f",
+   "DashUrl": "dashes/fx-24/dash.json",
+   "PreviewUrl": "dashes/fx-24/preview.png"
+  },
+  {
+   "Id": "lmgt3-mercedes-amg-gt3",
+   "Kind": "dash",
+   "Name": "Mercedes AMG GT3 (LMU + iRacing)",
+   "Author": "Redadeg (lmu-dashboards.com)",
+   "Description": "Converted for the FX Pro by FX Unleashed from Redadeg's SimHub dash \"LMGT3 Mercedes AMG GT3\" (https://lmu-dashboards.com). One dash for Le Mans Ultimate and iRacing (the iRacing port is by Mac): it follows the game SimHub reports (iRacing: T WATER, V BATT, T OIL and T GEAR boxes, TC2 / TC3, track wetness, headlight flash). Parts flip on their own, as in the original: the lap time box (lap time, last lap, predicted, best: Next page 1), the tyres over the left boxes (pressures and temperatures, brakes: Next page 2) and the flag bars at the sides (Next page 3). Runs best with the screen's RAM drive (Wheel tab).",
+   "Version": "1.1.2",
+   "Games": [
+    "Le Mans Ultimate",
+    "iRacing"
+   ],
+   "Cars": [],
+   "Tags": [
+    "lmu",
+    "iracing",
+    "lmgt3",
+    "endurance",
+    "ram-drive"
+   ],
+   "License": "Converted work, rights with the original author",
+   "Source": "Redadeg's SimHub dash \"LMGT3 Mercedes AMG GT3\", https://lmu-dashboards.com",
+   "Created": "2026-10-07",
+   "Updated": "2026-10-18",
+   "FormatVersion": 4,
+   "MinPlugin": "0.7.0",
+   "BytesStatic": 26106,
+   "BytesPerSecond": 3088,
+   "Sha256": "7758fcfa3007d178a4196d2e13f61e32a332fa4dd671476b3e81acc669026106",
+   "HasScript": true,
+   "DashUrl": "dashes/lmgt3-mercedes-amg-gt3/dash.json",
+   "PreviewUrl": "dashes/lmgt3-mercedes-amg-gt3/preview.png"
+  },
+  {
+   "Id": "lmgt3-porsche-911-gt3-r",
+   "Kind": "dash",
+   "Name": "LMGT3 Porsche 911 GT3 R",
+   "Author": "Redadeg (lmu-dashboards.com)",
+   "Description": "Converted for the FX Pro by N.P from Redadeg's SimHub dash \"LMGT3 Porsche 911 GT3 R - standard size DDU\" (https://lmu-dashboards.com). Three pages (Next page 1): race, race with the virtual energy bar, qualifying with the delta bar. Pop-ups for TC, ABS, engine map and brake bias changes, the pit limiter and pit stop, the race start, a lap summary per session, and alarms for low energy and a flat tyre (put away with Next page 2 and 3). Runs best with the screen's RAM drive (Wheel tab).",
+   "Version": "1.0.0",
+   "Games": [
+    "Le Mans Ultimate"
+   ],
+   "Cars": [],
+   "Tags": [
+    "lmu",
+    "lmgt3",
+    "endurance",
+    "ram-drive"
+   ],
+   "License": "Converted work, rights with the original author",
+   "Source": "Redadeg's SimHub dash \"LMGT3 Porsche 911 GT3 R - standard size DDU\", https://lmu-dashboards.com",
+   "Created": "2026-10-11",
+   "Updated": "2026-10-11",
+   "FormatVersion": 4,
+   "MinPlugin": "0.7.0",
+   "BytesStatic": 27749,
+   "BytesPerSecond": 2274,
+   "Sha256": "2e5af6594690e6dbd3f8bfb84bcf489611ce38eaad670abd8263c0ad4bd75a03",
+   "HasScript": true,
+   "DashUrl": "dashes/lmgt3-porsche-911-gt3-r/dash.json",
+   "PreviewUrl": "dashes/lmgt3-porsche-911-gt3-r/preview.png"
+  },
   {
    "Id": "toyota-gr010-hybrid",
    "Kind": "dash",
    "Name": "Toyota GR010 Hybrid",
    "Author": "Redadeg (lmu-dashboards.com)",
-   "Description": "Converted for the FX Pro by FX Unleashed from Redadeg's SimHub dash \"Toyota GR010 Hybrid\" (https://lmu-dashboards.com).",
-   "Version": "1.0.0",
+   "Description": "Converted for the FX Pro by FX Unleashed from Redadeg's SimHub dash \"Toyota GR010 Hybrid\" (https://lmu-dashboards.com). Two pages in the bottom bar, as in the original: the anti-roll bars, and migration / regen (bind Next / Previous page to a wheel button).",
+   "Version": "1.2.0",
    "Games": [
     "Le Mans Ultimate"
    ],
@@ -22,15 +113,217 @@
    "License": "Converted work, rights with the original author",
    "Source": "Redadeg's SimHub dash \"Toyota GR010 Hybrid\", https://lmu-dashboards.com",
    "Created": "2026-10-03",
-   "Updated": "2026-10-03",
-   "FormatVersion": 2,
-   "MinPlugin": "0.5.2",
-   "BytesStatic": 37273,
-   "BytesPerSecond": 3530,
-   "Sha256": "4beceb7e91607fca10e89768f9295fc873ce09bb13f04e434d069a962d5c8088",
+   "Updated": "2026-10-10",
+   "FormatVersion": 3,
+   "MinPlugin": "0.6.0",
+   "BytesStatic": 55305,
+   "BytesPerSecond": 3539,
+   "Sha256": "de79185a90cd1ff67f51f82f00691794767596c305ccdfda43be26f76c2ce1c3",
    "HasScript": true,
    "DashUrl": "dashes/toyota-gr010-hybrid/dash.json",
    "PreviewUrl": "dashes/toyota-gr010-hybrid/preview.png"
+  },
+  {
+   "Id": "lmgt3-ferrari-296",
+   "Kind": "dash",
+   "Name": "LMGT3 Ferrari 296",
+   "Author": "Redadeg (lmu-dashboards.com)",
+   "Description": "Converted for the FX Pro by FX Unleashed from Redadeg's SimHub dash \"LMGT3 Ferrari 296\" (https://lmu-dashboards.com). Parts flip on their own, as in the original: the tyres, pressures or temperatures (Next page 1); the lap time panel: last lap, lap time, predicted, overall best, personal best (Next page 2); the two energy-low warnings are put away with Next page 3 and 4. Runs best with the screen's RAM drive (Wheel tab).",
+   "Version": "1.0.0",
+   "Games": [
+    "Le Mans Ultimate"
+   ],
+   "Cars": [],
+   "Tags": [
+    "lmu",
+    "lmgt3",
+    "endurance",
+    "ram-drive"
+   ],
+   "License": "Converted work, rights with the original author",
+   "Source": "Redadeg's SimHub dash \"LMGT3 Ferrari 296\", https://lmu-dashboards.com",
+   "Created": "2026-10-07",
+   "Updated": "2026-10-07",
+   "FormatVersion": 4,
+   "MinPlugin": "0.7.0",
+   "BytesStatic": 95499,
+   "BytesPerSecond": 4956,
+   "Sha256": "87894e53aac1946b78723511b62a754c9e8502dcbb71826c1d0db47446c62427",
+   "HasScript": true,
+   "DashUrl": "dashes/lmgt3-ferrari-296/dash.json",
+   "PreviewUrl": "dashes/lmgt3-ferrari-296/preview.png"
+  },
+  {
+   "Id": "ferrari296iracing",
+   "Kind": "dash",
+   "Name": "Ferrari 296 GT3 - iRacing v0.1",
+   "Author": "ScreaM",
+   "Description": "Replica of the iRacing Ferrari 296 GT3 dashboard",
+   "Version": "1.0.0",
+   "Games": [
+    "iRacing"
+   ],
+   "Cars": [
+    "Ferrari 296 GT3"
+   ],
+   "Tags": [
+    "Ferrari",
+    "296",
+    "GT3"
+   ],
+   "License": "CC-BY-4.0",
+   "Source": "Imported from a file",
+   "Permission": "My own original work",
+   "Created": "2026-10-07",
+   "Updated": "2026-10-07",
+   "FormatVersion": 3,
+   "MinPlugin": "0.6.0",
+   "BytesStatic": 43534,
+   "BytesPerSecond": 5559,
+   "Sha256": "fd789e7f6d293d46a5245e03284f628a3cd31ffe3081bc9d9f2de5e02742ce72",
+   "HasScript": true,
+   "DashUrl": "dashes/ferrari296iracing/dash.json",
+   "PreviewUrl": "dashes/ferrari296iracing/preview.png"
+  },
+  {
+   "Id": "aim-mychron5-2t",
+   "Kind": "dash",
+   "Name": "AiM MyChron5 2T",
+   "Author": "Chips",
+   "Description": "The LCD of the AiM MyChron5 2T from iRacing's Formula Vee (SimHub dash by Chips), without the device around it. Pages: blue, red, orange and green backlight.",
+   "Version": "1.0.0",
+   "Games": [
+    "iRacing"
+   ],
+   "Cars": [],
+   "Tags": [
+    "iracing",
+    "formula-vee",
+    "aim"
+   ],
+   "License": "Converted work, rights with the original author",
+   "Source": "SimHub dash \"AIM MyChron5 2T\" by Chips",
+   "Created": "2026-10-07",
+   "Updated": "2026-10-07",
+   "FormatVersion": 3,
+   "MinPlugin": "0.6.0",
+   "BytesStatic": 0,
+   "BytesPerSecond": 1365,
+   "Sha256": "9c77f63dba7916f96707f68fe8a8ada881cfd8391a9c5f534a0d447cbd125f7d",
+   "DashUrl": "dashes/aim-mychron5-2t/dash.json",
+   "PreviewUrl": "dashes/aim-mychron5-2t/preview.png"
+  },
+  {
+   "Id": "slipstream",
+   "Kind": "dash",
+   "Name": "SLIPSTREAM",
+   "Author": "FX Unleashed",
+   "Description": "Original hot-lapping dash in a livery look: a huge gear, a hero delta with tape, predicted, last and best lap, sector splits and tyre temperatures as colour blocks, and a settings strip.",
+   "Version": "1.0.1",
+   "Games": [],
+   "Cars": [],
+   "Tags": [
+    "hot-lap",
+    "sectors",
+    "tyres",
+    "livery"
+   ],
+   "License": "CC-BY-4.0",
+   "Created": "2026-10-02",
+   "Updated": "2026-10-05",
+   "FormatVersion": 2,
+   "MinPlugin": "0.3.0-beta.1",
+   "BytesStatic": 35448,
+   "BytesPerSecond": 970,
+   "Sha256": "afd97fe225940cfbb501a9f3f2bda31885677da72197162ea45b9c8732b645bd",
+   "DashUrl": "dashes/slipstream/dash.json",
+   "PreviewUrl": "dashes/slipstream/preview.png"
+  },
+  {
+   "Id": "lmp3-ginetta-g61",
+   "Kind": "dash",
+   "Name": "LMP3 Ginetta G61",
+   "Author": "Redadeg (lmu-dashboards.com)",
+   "Description": "Converted for the FX Pro by FX Unleashed from Redadeg's SimHub dash \"LMP3 Ginetta G61\" (https://lmu-dashboards.com). Three pages in the tyre panel: tyre pressures, brake temperatures and tyre temperatures (bind Next / Previous page to a wheel button).",
+   "Version": "1.0.0",
+   "Games": [
+    "Le Mans Ultimate"
+   ],
+   "Cars": [],
+   "Tags": [
+    "lmu",
+    "lmp3",
+    "endurance"
+   ],
+   "License": "Converted work, rights with the original author",
+   "Source": "Redadeg's SimHub dash \"LMP3 Ginetta G61\", https://lmu-dashboards.com",
+   "Created": "2026-10-05",
+   "Updated": "2026-10-05",
+   "FormatVersion": 3,
+   "MinPlugin": "0.6.1",
+   "BytesStatic": 30346,
+   "BytesPerSecond": 2164,
+   "Sha256": "0d5a43a6415db0c1e5c26371ddb83b8e1181c1be3d14119e15212b9df15b6726",
+   "DashUrl": "dashes/lmp3-ginetta-g61/dash.json",
+   "PreviewUrl": "dashes/lmp3-ginetta-g61/preview.png"
+  },
+  {
+   "Id": "lmgt3-mustang",
+   "Kind": "dash",
+   "Name": "LMGT3 Ford Mustang GT3",
+   "Author": "Redadeg (lmu-dashboards.com)",
+   "Description": "Converted for the FX Pro by FX Unleashed from Redadeg's SimHub dash \"LMGT3 Ford Mustang GT3\" (https://lmu-dashboards.com).",
+   "Version": "1.1.0",
+   "Games": [
+    "Le Mans Ultimate"
+   ],
+   "Cars": [],
+   "Tags": [
+    "lmu",
+    "gt3",
+    "endurance"
+   ],
+   "License": "Converted work, rights with the original author",
+   "Source": "Redadeg's SimHub dash \"LMGT3 Ford Mustang GT3\", https://lmu-dashboards.com",
+   "Created": "2026-10-04",
+   "Updated": "2026-10-05",
+   "FormatVersion": 3,
+   "MinPlugin": "0.6.0",
+   "BytesStatic": 17212,
+   "BytesPerSecond": 2666,
+   "Sha256": "0df7c4c4fa97372f25c0f9abeaedc6ca904358806ea27f07aa80ef164dc4a061",
+   "HasScript": true,
+   "DashUrl": "dashes/lmgt3-mustang/dash.json",
+   "PreviewUrl": "dashes/lmgt3-mustang/preview.png"
+  },
+  {
+   "Id": "lmgt3-aston-martin",
+   "Kind": "dash",
+   "Name": "LMGT3 Aston Martin Vantage AMR",
+   "Author": "Redadeg (lmu-dashboards.com)",
+   "Description": "Converted for the FX Pro by FX Unleashed from Redadeg's SimHub dash \"LMGT3 Aston Martin Vantage AMR GT3 Evo\" (https://lmu-dashboards.com). Three parts flip on their own, as in the original: energy / fuel (Next page 1), the lap times (Next page 2) and the tyres (Next page 3); Next page flips all three.",
+   "Version": "1.0.0",
+   "Games": [
+    "Le Mans Ultimate"
+   ],
+   "Cars": [],
+   "Tags": [
+    "lmu",
+    "lmgt3",
+    "endurance"
+   ],
+   "License": "Converted work, rights with the original author",
+   "Source": "Redadeg's SimHub dash \"LMGT3 Aston Martin Vantage AMR GT3 Evo\", https://lmu-dashboards.com",
+   "Created": "2026-10-05",
+   "Updated": "2026-10-05",
+   "FormatVersion": 4,
+   "MinPlugin": "0.7.0",
+   "BytesStatic": 143670,
+   "BytesPerSecond": 4649,
+   "Sha256": "56fd4de4cd72ac66a0c78e416d5f97a675c993ee8e5a99e10ad99378a44064bc",
+   "HasScript": true,
+   "DashUrl": "dashes/lmgt3-aston-martin/dash.json",
+   "PreviewUrl": "dashes/lmgt3-aston-martin/preview.png"
   },
   {
    "Id": "lmgt3-mclaren-720s",
@@ -60,32 +353,6 @@
    "HasScript": true,
    "DashUrl": "dashes/lmgt3-mclaren-720s/dash.json",
    "PreviewUrl": "dashes/lmgt3-mclaren-720s/preview.png"
-  },
-  {
-   "Id": "slipstream",
-   "Kind": "dash",
-   "Name": "SLIPSTREAM",
-   "Author": "FX Unleashed",
-   "Description": "Original hot-lapping dash in a livery look: a huge gear, a hero delta with tape, predicted, last and best lap, sector splits and tyre temperatures as colour blocks, and a settings strip.",
-   "Version": "1.0.0",
-   "Games": [],
-   "Cars": [],
-   "Tags": [
-    "hot-lap",
-    "sectors",
-    "tyres",
-    "livery"
-   ],
-   "License": "CC-BY-4.0",
-   "Created": "2026-10-02",
-   "Updated": "2026-10-02",
-   "FormatVersion": 2,
-   "MinPlugin": "0.3.0-beta.1",
-   "BytesStatic": 35448,
-   "BytesPerSecond": 970,
-   "Sha256": "d97500201fcabf630d0fd17ed02d613e2fb759f48e7306feee172d1289bce967",
-   "DashUrl": "dashes/slipstream/dash.json",
-   "PreviewUrl": "dashes/slipstream/preview.png"
   },
   {
    "Id": "nocturne-red",

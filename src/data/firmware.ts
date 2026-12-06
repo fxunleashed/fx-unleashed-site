@@ -7,6 +7,7 @@ export const BUILDS = [
   { n: 7, title: "The wheel says which build it runs", status: "tested", text: "On the plugin's question the wheel reports its build number, so no more \"my wheel runs the patch\" checkbox." },
   { n: 8, title: "You choose the dash button and the upper paddles", status: "tested", text: "The dash button and the two upper paddles are sent to buttons you pick in the plugin (the paddles send nothing over USB on a stock wheel). Only active in USB mode." },
   { n: 9, title: "48 buttons: room for every control", status: "tested", text: "The wheel reports 48 buttons instead of 40, so the dash button and the upper paddles get their own slots (41 to 43) and share nothing with an encoder or a roller. SimPro still connects and reads the wheel as before." },
+  { n: 10, title: "A faster link to the screen", status: "tested", text: "The plugin sends drawing commands in a compact form that the wheel writes out for the screen, at a higher speed: about 2.7 times the throughput. Dashes load faster, page flips and overlays appear sooner, and a dash at 60 updates a second has more room in each frame. The plugin can also read what the screen answers. New: on one wheel so far." },
 ];
 
 export const LAYERS = [

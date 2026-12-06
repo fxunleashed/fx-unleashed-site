@@ -82,6 +82,10 @@ is on the About tab.
 *GT Neo:* it needs no custom firmware, so skip steps 1 and 3: hold button 3 while the base powers up, plug the USB cable in, and
 do step 2. It is newer and less tested than the FX Pro.
 
+*FX:* it needs no custom firmware either, so skip steps 1 and 3: update it to app 1.3.5 in SimPro if it runs an older one,
+plug its USB cable in, and do step 2. Its lights use the wheel's own 8 colours. It is the newest wheel here and not yet
+tried with the plugin.
+
 ## 3. Turn on picture memory
 
 ***Optional, but highly recommended.*** *About 3 minutes. Needs steps 1 and 2.* This is the screen's **RAM patch**: the plugin
@@ -158,7 +162,8 @@ through the base. In each game, bind your wheel buttons and paddles once to that
 
 Steering, pedals and force feedback stay on the base as before. The dash button has a button number of its own (41 with
 the current custom firmware; the Wheel tab shows it and lets you change it). Some games only list 32 buttons, so bind it to a plugin
-action instead (Wheel tab > Quick controls > Wheel buttons), e.g. "Next dash".
+action instead (Wheel tab > Quick controls > Wheel buttons), e.g. "Next dash". Dashes with pages (the built-in Mustang:
+tyres and brakes, or the delta bar) flip with "Next page" / "Previous page" (Dashes tab, Switch while driving).
 
 ## Updating, and going back to stock
 
